@@ -1,3 +1,15 @@
+# Summary pages
+
+[学习资料参考：从深度学习到自然语言处理](http://www.jianshu.com/p/b80b1d0a063a)
+
+[深度学习与自然语言处理 主要概念一览](http://www.jianshu.com/p/6993edef96e4)
+
+# Online courses
+
+[CS224d: Deep Learning for Natural Language Processing](http://cs224d.stanford.edu/syllabus.html)
+
+[Unsupervised Feature Learning and Deep Learning](http://ufldl.stanford.edu/wiki/index.php/UFLDL_Tutorial)
+
 # Useful information
 
 [Deep Learning, NLP, and Representations](http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/)
