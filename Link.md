@@ -22,6 +22,16 @@
 
 [语义分析的一些方法(二)](http://www.flickering.cn/ads/2015/02/%E8%AF%AD%E4%B9%89%E5%88%86%E6%9E%90%E7%9A%84%E4%B8%80%E4%BA%9B%E6%96%B9%E6%B3%95%E4%BA%8C/)
 
+[Generative Adversarial Networks](http://blog.aylien.com/introduction-generative-adversarial-networks-code-tensorflow/)
+
+[生成对抗网络101 终极入门与通俗解析](http://nooverfit.com/wp/9-%E7%94%9F%E6%88%90%E5%AF%B9%E6%8A%97%E7%BD%91%E7%BB%9C101-%E7%BB%88%E6%9E%81%E5%85%A5%E9%97%A8-%E9%80%9A%E4%BF%97%E8%A7%A3%E6%9E%90/)
+
+[手把手教你写一个生成对抗网络](http://nooverfit.com/wp/%E6%89%8B%E6%8A%8A%E6%89%8B%E6%95%99%E4%BD%A0%E5%86%99%E4%B8%80%E4%B8%AA%E7%94%9F%E6%88%90%E5%AF%B9%E6%8A%97%E7%BD%91%E7%BB%9C-%E7%94%9F%E6%88%90%E5%AF%B9%E6%8A%97%E7%BD%91%E7%BB%9C%E4%BB%A3/)
+
+[CNN in NLP](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp)
+
+
+
 # Libraries and codes
 
 Excellent wrapper for TensorFlow
