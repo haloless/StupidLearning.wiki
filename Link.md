@@ -40,7 +40,7 @@ Excellent wrapper for TensorFlow
 Preparing text for DL in Python
 [spaCy](https://spacy.io/)
 
-
+[JIEBA中文分词](https://github.com/fxsjy/jieba)
 
 
 
