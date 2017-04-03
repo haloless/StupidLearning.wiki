@@ -4,11 +4,19 @@
 
 [深度学习与自然语言处理 主要概念一览](http://www.jianshu.com/p/6993edef96e4)
 
+[DIY-Data-Science](https://github.com/jxieeducation/DIY-Data-Science/tree/master/frameworks)
+
+
+
 # Online courses
 
 [CS224d: Deep Learning for Natural Language Processing](http://cs224d.stanford.edu/syllabus.html)
 
+[CS224n: Natural Language Processing with Deep Learning](http://web.stanford.edu/class/cs224n/syllabus.html)
+
 [Unsupervised Feature Learning and Deep Learning](http://ufldl.stanford.edu/wiki/index.php/UFLDL_Tutorial)
+
+[oxford-cs-deepnlp-2017](https://github.com/oxford-cs-deepnlp-2017)
 
 # Useful information
 
@@ -30,7 +38,7 @@
 
 [CNN in NLP](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp)
 
-
+[Char-level RNN](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
 
 # Libraries and codes
 
