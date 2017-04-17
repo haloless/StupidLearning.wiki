@@ -40,6 +40,7 @@
 
 [Char-level RNN](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
 
+
 # Libraries and codes
 
 Excellent wrapper for TensorFlow
@@ -47,6 +48,9 @@ Excellent wrapper for TensorFlow
 
 Preparing text for DL in Python
 [spaCy](https://spacy.io/)
+
+Latent Semantic Analysis, Latent Dirichlet Allocation and Random Projections
+[gensim](https://radimrehurek.com/gensim/intro.html)
 
 [JIEBA中文分词](https://github.com/fxsjy/jieba)
 
@@ -56,13 +60,32 @@ Preparing text for DL in Python
 
 [glove-python](https://github.com/maciejkula/glove-python)
 
+[setence2vec](https://github.com/klb3713/sentence2vec)
+
+
+
 # 中文处理
 
 [中英文维基百科语料上的Word2Vec实验](http://www.52nlp.cn/%E4%B8%AD%E8%8B%B1%E6%96%87%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%E8%AF%AD%E6%96%99%E4%B8%8A%E7%9A%84word2vec%E5%AE%9E%E9%AA%8C)
 
 [用MeCab打造一套实用的中文分词系统](http://www.52nlp.cn/%E7%94%A8mecab%E6%89%93%E9%80%A0%E4%B8%80%E5%A5%97%E5%AE%9E%E7%94%A8%E7%9A%84%E4%B8%AD%E6%96%87%E5%88%86%E8%AF%8D%E7%B3%BB%E7%BB%9F)
 
+[Doc2Vecの仕組みとgensimを使った文書類似度算出チュートリアル](https://deepage.net/machine_learning/2017/01/08/doc2vec.html)
 
+[使用 gensim 訓練中文詞向量](https://github.com/zake7749/word2vec-tutorial)
+
+[Open Chinese Convert 開放中文轉換](https://github.com/BYVoid/OpenCC)
+
+[基於詞向量的主題匹配](http://zake7749.github.io/2016/08/30/chatterbot-with-word2vec/)
+[匹配生成推文](https://github.com/zake7749/PTT-Chat-Generator)
+
+[聊天機器人的開發思路](http://zake7749.github.io/2016/12/17/how-to-develop-chatbot/)
+[基於向量匹配的情境式聊天機器人](https://github.com/zake7749/Chatbot)
+
+
+# Corpus data source
+
+[livedoor ニュースコーパス](https://www.rondhuit.com/download.html#ldcc)
 
 
 
