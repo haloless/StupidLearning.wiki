@@ -50,6 +50,9 @@ Preparing text for DL in Python
 
 [JIEBA中文分词](https://github.com/fxsjy/jieba)
 
+[TuShare是一个免费、开源的python财经数据接口包](http://tushare.org/)
+
+[Nearest neighbor search: comparison of different algorithms](https://github.com/DBWangGroupUNSW/nns_benchmark) 
 
 
 
