@@ -54,5 +54,16 @@ Preparing text for DL in Python
 
 [Nearest neighbor search: comparison of different algorithms](https://github.com/DBWangGroupUNSW/nns_benchmark) 
 
+[glove-python](https://github.com/maciejkula/glove-python)
+
+# 中文处理
+
+[中英文维基百科语料上的Word2Vec实验](http://www.52nlp.cn/%E4%B8%AD%E8%8B%B1%E6%96%87%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%E8%AF%AD%E6%96%99%E4%B8%8A%E7%9A%84word2vec%E5%AE%9E%E9%AA%8C)
+
+[用MeCab打造一套实用的中文分词系统](http://www.52nlp.cn/%E7%94%A8mecab%E6%89%93%E9%80%A0%E4%B8%80%E5%A5%97%E5%AE%9E%E7%94%A8%E7%9A%84%E4%B8%AD%E6%96%87%E5%88%86%E8%AF%8D%E7%B3%BB%E7%BB%9F)
+
+
+
+
 
 
